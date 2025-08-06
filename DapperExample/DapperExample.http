@@ -1,0 +1,13 @@
+﻿@DapperExample_HostAddress = https://localhost:44369
+
+@name = mew
+POST {{DapperExample_HostAddress}}/addPokemon/{{name}}
+Content-Type: application/json
+{
+  "name": name
+}
+###
+
+GET {{DapperExample_HostAddress}}/myPokedex/{{name}}
+
+###
